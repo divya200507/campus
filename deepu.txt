@@ -1,0 +1,5 @@
+create a user regestraton form and store data the form must be have date format
+ *create a page to list the register users 
+ *In the list page give an options to set a date  format
+*JWT token
+*Oauth
